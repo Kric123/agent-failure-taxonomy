@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentfail"
+version = "0.1.0"
+description = "Attribute agent failures to planning, tool selection, execution, or recovery, instead of reporting a pass rate."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Kyle Riccardi", email = "kylericcardi99@gmail.com" }]
+keywords = ["agents", "llm", "evaluation", "failure-analysis", "observability", "tool-use"]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Repository = "https://github.com/Kric123/agent-failure-taxonomy"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
